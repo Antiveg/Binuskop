@@ -16,10 +16,6 @@
 
 ---
 
-## 📱 About the Application
-
-**BinusKop** is a web-based application designed to provide a modern, fast, and convenient cinema experience. This project was developed as part of the **Software Engineering** at Advanced Bootcamp IT Division Binus University.
-
 ### ✨ Main Features:
 - Digital movie ticket booking
 - Intuitive and responsive user interface
